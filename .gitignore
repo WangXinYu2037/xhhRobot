@@ -1,0 +1,9 @@
+log/
+*.json
+sql.db
+*.exe
+*.png
+go/
+.gopath/
+zig/
+zig-*.zip
